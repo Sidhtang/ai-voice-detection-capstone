@@ -15,6 +15,7 @@ interface AnalysisResult {
   summary: string;
   key_indicators: string[];
   recommended_actions: string[];
+  transcript_notice?: string;
 }
 
 const DIMENSION_LABELS: Record<string, { label: string; icon: string }> = {
